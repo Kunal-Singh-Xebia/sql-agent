@@ -212,7 +212,7 @@ if __name__ == "__main__":
 #             )
 #         llm = ChatGroq(
 #             model=MODEL,
-#             api_key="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",
+#             api_key="GROQ_API_KEY",
 #             temperature=0,
 #             max_tokens=1024,
 #         )  # deterministic answers
