@@ -1,2 +1,13 @@
-#ignore below files
+# Environment variables
 .env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
